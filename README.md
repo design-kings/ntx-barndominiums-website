@@ -35,7 +35,7 @@ The gallery photos came from past builds posted on the Titan Metal Buildings Fac
 
 ## Cache busting
 
-`assets/site.css` is linked with `?v=10` and `assets/site.js` with `?v=4`. Bump the number on all pages whenever either file changes.
+`assets/site.css` is linked with `?v=11` and `assets/site.js` with `?v=4`. Bump the number on all pages whenever either file changes.
 
 ---
 
