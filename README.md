@@ -15,7 +15,7 @@ Four pages sharing one stylesheet and one script, built from the same system as 
 
 ## Business details used
 
-11970 FM 730 N, Azle, TX 76020 | 940-627-2017 | northtexasbarndominiums@gmail.com | Mon to Fri, 8am to 5pm | within about an hour of Decatur across Denton, Jack, Montague, Parker, Tarrant and Wise counties.
+11970 FM 730 N, Azle, TX 76020 | 940-627-7051 | northtexasbarndominiums@gmail.com | Mon to Fri, 8am to 5pm | within about an hour of Decatur across Denton, Jack, Montague, Parker, Tarrant and Wise counties.
 
 ## Photos
 
@@ -35,7 +35,7 @@ The gallery photos came from past builds posted on the Titan Metal Buildings Fac
 
 ## Cache busting
 
-`assets/site.css` and `assets/site.js` are linked with `?v=2`. Bump the number on all pages whenever either file changes.
+`assets/site.css` is linked with `?v=2` and `assets/site.js` with `?v=3`. Bump the number on all pages whenever either file changes.
 
 ---
 
