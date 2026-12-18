@@ -201,6 +201,15 @@
     if (e.key === 'Escape') set(false);
   });
   window.addEventListener('resize', function(){
-    if (window.innerWidth > 768) set(false);
+    if (window.innerWidth > 900) set(false);
   });
+})();
+
+/* Header: shrink the logo once the page scrolls past the top */
+(function(){
+  var nav = document.getElementById('site-nav') || document.querySelector('nav');
+  if (!nav) return;
+  function update(){ nav.classList.toggle('shrink', window.scrollY > 40); }
+  update();
+  window.addEventListener('scroll', update, { passive: true });
 })();
