@@ -16,96 +16,67 @@
 <meta property="og:url" content="https://ntxbarndos.com/portfolio.html">
 <meta property="og:image" content="https://ntxbarndos.com/assets/img/hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Work+Sans:wght@400;500;600&family=Montserrat:wght@500&family=Ephesis&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="assets/site.css?v=4">
+<link rel="stylesheet" href="assets/site.css?v=5">
 </head>
 <body>
 <div class="mock-note">PREVIEW FOR REVIEW | Not live yet. Photos are from past builds; project names and details coming soon.</div>
 
-<nav>
-  <a class="nav-logo" href="index.html" aria-label="North Texas Barndominiums home"><img src="assets/img/logo.png" alt="North Texas Barndominiums"></a>
+<nav id="site-nav">
+  <a class="nav-logo" href="index.html" aria-label="North Texas Barndominiums home"><img src="assets/img/logo-stacked.svg" alt="North Texas Barndominiums" width="223" height="110"></a>
   <div class="nav-links" id="nav-menu"><a href="index.html">Home</a><a href="about.html">About</a><a href="portfolio.html" class="active" aria-current="page">Portfolio</a><a href="contact.html">Contact</a></div>
-  <a href="contact.html" class="nav-cta">Get a Quote</a>
+  <a href="contact.html" class="btn nav-cta">Get a Quote</a>
   <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu"><span></span><span></span><span></span></button>
 </nav>
 
-<section style="padding-bottom:48px;">
-  <div class="section-eyebrow">Our work</div>
-  <h1 class="section-title">Barndos built across North Texas.</h1>
-  <p class="section-body section-body-wide">A look at the exteriors, kitchens, living spaces and baths we&#x27;ve built. Each barndo is designed around the owner, the land and the life they want to live in it. Tap any photo to see it larger.</p>
+<section style="padding-bottom:70px;">
+  <div class="k">Our work</div>
+  <h1 class="page-title">Barndos built across <em>North Texas.</em></h1>
+  <p class="lead">A look at the exteriors, kitchens, living spaces and baths we've built. Each barndo is designed around the owner, the land and the life they want to live in it. Tap any photo to see it larger.</p>
+  <div class="work"><a class="w" href="#exteriors"><img src="assets/img/gallery/ext-red-porch.jpg" alt="Red barndo with a stone wainscot and a covered porch" loading="lazy" decoding="async"><h3>Exteriors</h3><p>Metal siding, porches and shop bays</p></a><a class="w" href="#living"><img src="assets/img/gallery/int-kitchen-teal-island.jpg" alt="Kitchen with a teal island and open shelving" loading="lazy" decoding="async"><h3>Kitchens &amp; Living</h3><p>Open, bright and made for gathering</p></a><a class="w" href="#baths"><img src="assets/img/gallery/bath-double-vanity.jpg" alt="Double vanity with a makeup counter" loading="lazy" decoding="async"><h3>Baths</h3><p>Finishes you'll use every day</p></a></div>
 </section>
-<div style="margin:0 60px 88px;">
-  <div class="portfolio-grid three">
-    <a class="portfolio-card" href="#exteriors"><img src="assets/img/gallery/ext-charcoal-shop.jpg" alt="Charcoal barndo with roll-up shop doors" loading="lazy" decoding="async"><div class="portfolio-card-info"><div class="portfolio-card-name">Exteriors</div></div></a><a class="portfolio-card" href="#living"><img src="assets/img/gallery/int-kitchen-barn-door.jpg" alt="Open kitchen and living area with a sliding barn door" loading="lazy" decoding="async"><div class="portfolio-card-info"><div class="portfolio-card-name">Kitchens &amp; Living</div></div></a><a class="portfolio-card" href="#baths"><img src="assets/img/gallery/bath-double-vanity.jpg" alt="Double vanity with a makeup counter" loading="lazy" decoding="async"><div class="portfolio-card-info"><div class="portfolio-card-name">Baths</div></div></a>
-  </div>
-</div>
 
-<div class="project-divider"></div>
-<section id="exteriors" style="padding-bottom:0;">
-  <div class="project-head">
-    <div>
-      <div class="section-eyebrow">Exteriors</div>
-      <h2 class="section-title">Steel outside, built to last.</h2>
-      <div class="rule"></div>
-      <p class="section-body">Metal siding, covered porches and shop bays, finished to fit the land and the way you use it.</p>
-    </div>
-    <div class="project-meta">North Texas Barndominiums<br>4 Photos</div>
-  </div>
-</section>
-<div class="project-gallery">
+<section class="cat" id="exteriors">
+  <div class="cat-head"><div><div class="k">Exteriors</div><h2>Steel outside, <em>built to last.</em></h2><p class="lead">Metal siding, covered porches and shop bays, finished to fit the land and the way you use it.</p></div><div class="cat-count">4 photos</div></div>
+  <div class="project-gallery">
 <div class="g lead" data-lb="exteriors"><img src="assets/img/gallery/ext-charcoal-shop.jpg" alt="Charcoal barndo with roll-up shop doors" loading="lazy" decoding="async"><div class="g-cap">Charcoal barndo with roll-up shop doors</div></div>
 <div class="g" data-lb="exteriors"><img src="assets/img/gallery/ext-red-porch.jpg" alt="Red barndo with stone wainscot and a covered porch" loading="lazy" decoding="async"><div class="g-cap">Red barndo with stone wainscot and a covered porch</div></div>
 <div class="g" data-lb="exteriors"><img src="assets/img/gallery/ext-steel-blue-porch.jpg" alt="Steel blue barndo with a front porch" loading="lazy" decoding="async"><div class="g-cap">Steel blue barndo with a front porch</div></div>
-<div class="g" data-lb="exteriors"><img src="assets/img/gallery/ext-acreage.jpg" alt="Barndo on open acreage" loading="lazy" decoding="async"><div class="g-cap">Barndo on open acreage</div></div>
+<div class="g wide" data-lb="exteriors"><img src="assets/img/gallery/ext-acreage.jpg" alt="Barndo on open acreage" loading="lazy" decoding="async"><div class="g-cap">Barndo on open acreage</div></div>
 </div>
-
-<div class="project-divider"></div>
-<section id="living" style="padding-bottom:0;">
-  <div class="project-head">
-    <div>
-      <div class="section-eyebrow">Kitchens &amp; Living</div>
-      <h2 class="section-title">Open, finished and built for real life.</h2>
-      <div class="rule"></div>
-      <p class="section-body">Open kitchens, custom barn doors and fireplaces that make a barndo feel like home.</p>
-    </div>
-    <div class="project-meta">North Texas Barndominiums<br>4 Photos</div>
-  </div>
 </section>
-<div class="project-gallery">
+
+<section class="cat batten" id="living">
+  <div class="cat-head"><div><div class="k">Kitchens &amp; Living</div><h2>Open, finished and <em>built for real life.</em></h2><p class="lead">Open kitchens, custom barn doors and fireplaces that make a barndo feel like home.</p></div><div class="cat-count">4 photos</div></div>
+  <div class="project-gallery">
 <div class="g lead" data-lb="living"><img src="assets/img/gallery/int-kitchen-barn-door.jpg" alt="Open kitchen and living area with a sliding barn door" loading="lazy" decoding="async"><div class="g-cap">Open kitchen and living area with a sliding barn door</div></div>
-<div class="g" data-lb="living"><img src="assets/img/gallery/int-kitchen-teal-island.jpg" alt="Kitchen with a teal island and open shelving" loading="lazy" decoding="async"><div class="g-cap">Kitchen with a teal island and open shelving</div></div>
+<div class="g wide2" data-lb="living"><img src="assets/img/gallery/int-kitchen-teal-island.jpg" alt="Kitchen with a teal island and open shelving" loading="lazy" decoding="async"><div class="g-cap">Kitchen with a teal island and open shelving</div></div>
 <div class="g tall" data-lb="living"><img src="assets/img/gallery/int-fireplace.jpg" alt="Painted brick fireplace with a wood mantel" loading="lazy" decoding="async"><div class="g-cap">Painted brick fireplace with a wood mantel</div></div>
 <div class="g" data-lb="living"><img src="assets/img/gallery/int-barn-door.jpg" alt="Custom sliding barn door" loading="lazy" decoding="async"><div class="g-cap">Custom sliding barn door</div></div>
 </div>
-
-<div class="project-divider"></div>
-<section id="baths" style="padding-bottom:0;">
-  <div class="project-head">
-    <div>
-      <div class="section-eyebrow">Baths</div>
-      <h2 class="section-title">Finishes you&#x27;ll use every day.</h2>
-      <div class="rule"></div>
-      <p class="section-body">Vanities, tile and fixtures chosen to match the rest of the home.</p>
-    </div>
-    <div class="project-meta">North Texas Barndominiums<br>3 Photos</div>
-  </div>
 </section>
-<div class="project-gallery">
-<div class="g lead" data-lb="baths"><img src="assets/img/gallery/bath-double-vanity.jpg" alt="Double vanity with a makeup counter" loading="lazy" decoding="async"><div class="g-cap">Double vanity with a makeup counter</div></div>
-<div class="g tall" data-lb="baths"><img src="assets/img/gallery/bath-granite-vanity.jpg" alt="Bath with a granite vanity" loading="lazy" decoding="async"><div class="g-cap">Bath with a granite vanity</div></div>
-<div class="g" data-lb="baths"><img src="assets/img/gallery/bath-vessel-sink.jpg" alt="Modern bath with a vessel sink" loading="lazy" decoding="async"><div class="g-cap">Modern bath with a vessel sink</div></div>
-</div>
 
-<div class="cta-band">
-  <div class="cta-text">Ready to build your <em>barndominium?</em></div>
-  <a href="tel:9406277051" class="btn-primary" style="white-space:nowrap;">Call 940-627-7051</a>
+<section class="cat" id="baths">
+  <div class="cat-head"><div><div class="k">Baths</div><h2>Finishes you'll <em>use every day.</em></h2><p class="lead">Vanities, tile and fixtures chosen to match the rest of the home.</p></div><div class="cat-count">3 photos</div></div>
+  <div class="project-gallery">
+<div class="g tall m-full" data-lb="baths"><img src="assets/img/gallery/bath-double-vanity.jpg" alt="Double vanity with a makeup counter" loading="lazy" decoding="async"><div class="g-cap">Double vanity with a makeup counter</div></div>
+<div class="g tall" data-lb="baths"><img src="assets/img/gallery/bath-granite-vanity.jpg" alt="Bath with a granite vanity" loading="lazy" decoding="async"><div class="g-cap">Bath with a granite vanity</div></div>
+<div class="g tall" data-lb="baths"><img src="assets/img/gallery/bath-vessel-sink.jpg" alt="Modern bath with a vessel sink" loading="lazy" decoding="async"><div class="g-cap">Modern bath with a vessel sink</div></div>
+</div>
+</section>
+
+<div class="cta">
+  <h2>Ready to build your <em>barndo?</em></h2>
+  <a href="tel:9406277051" class="btn">Call 940-627-7051</a>
 </div>
 
 <footer>
   <div class="footer-top">
     <div>
-      <a class="footer-logo" href="index.html" aria-label="North Texas Barndominiums home"><img src="assets/img/logo-reverse.png" alt="North Texas Barndominiums"></a>
+      <a class="footer-logo" href="index.html" aria-label="North Texas Barndominiums home"><img src="assets/img/logo-texas.svg" width="128" height="120" alt="North Texas Barndominiums"></a>
       <p class="footer-tagline">Custom barndominiums designed around you and built to last across North Texas.</p>
     </div>
     <div>
@@ -128,6 +99,6 @@
   <button class="lb-btn lb-next" id="lb-next" aria-label="Next">&rsaquo;</button>
   <div class="lb-cap" id="lb-cap"></div>
 </div>
-<script src="assets/site.js?v=3"></script>
+<script src="assets/site.js?v=4"></script>
 </body>
 </html>

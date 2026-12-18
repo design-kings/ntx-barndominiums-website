@@ -16,7 +16,9 @@
 <meta property="og:url" content="https://ntxbarndos.com/contact.html">
 <meta property="og:image" content="https://ntxbarndos.com/assets/img/hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Work+Sans:wght@400;500;600&family=Montserrat:wght@500&family=Ephesis&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -91,22 +93,22 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="assets/site.css?v=4">
+<link rel="stylesheet" href="assets/site.css?v=5">
 </head>
 <body>
 <div class="mock-note">PREVIEW FOR REVIEW | Not live yet. Photos are from past builds; project names and details coming soon.</div>
 
-<nav>
-  <a class="nav-logo" href="index.html" aria-label="North Texas Barndominiums home"><img src="assets/img/logo.png" alt="North Texas Barndominiums"></a>
+<nav id="site-nav">
+  <a class="nav-logo" href="index.html" aria-label="North Texas Barndominiums home"><img src="assets/img/logo-stacked.svg" alt="North Texas Barndominiums" width="223" height="110"></a>
   <div class="nav-links" id="nav-menu"><a href="index.html">Home</a><a href="about.html">About</a><a href="portfolio.html">Portfolio</a><a href="contact.html" class="active" aria-current="page">Contact</a></div>
-  <a href="contact.html" class="nav-cta">Get a Quote</a>
+  <a href="contact.html" class="btn nav-cta">Get a Quote</a>
   <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu"><span></span><span></span><span></span></button>
 </nav>
 
 <section id="contact">
-  <div class="section-eyebrow">Get in touch</div>
-  <h1 class="section-title">Let's talk about your project.</h1>
-  <p class="section-body section-body-wide" style="margin-bottom:56px;">Tell us what you have in mind. Fill out the form and we'll be in touch within one business day.</p>
+  <div class="k">Get in touch</div>
+  <h1 class="page-title">Let's talk about <em>your project.</em></h1>
+  <p class="lead">Tell us what you have in mind. Fill out the form and we'll be in touch within one business day.</p>
   <div class="contact-split">
     <form class="contact-form" id="contact-form" data-access-key="WEB3FORMS_ACCESS_KEY" novalidate>
       <input type="hidden" name="subject" value="New website inquiry | North Texas Barndominiums">
@@ -117,28 +119,26 @@
       <div class="form-field"><label class="form-label" for="cf-phone">Phone Number</label><input class="form-input" id="cf-phone" name="phone" type="tel" placeholder="(XXX) XXX-XXXX" autocomplete="tel"></div>
       <div class="form-field"><label class="form-label" for="cf-city">City / County</label><input class="form-input" id="cf-city" name="city" type="text" placeholder="Where will you be building?"></div>
       <div class="form-field"><label class="form-label" for="cf-message">Tell us about your project</label><textarea class="form-textarea" id="cf-message" name="message" placeholder="Size, how you'll use it, timeline, or anything else..." required></textarea></div>
-      <button type="submit" class="btn-primary form-submit" id="cf-submit">Send Message</button>
+      <button type="submit" class="btn form-submit" id="cf-submit">Send Message</button>
       <p class="form-status" id="cf-status" role="status" aria-live="polite"></p>
     </form>
-    <div>
-      <div class="contact-info-item"><div class="contact-info-label">Phone</div><div class="contact-info-value"><a href="tel:9406277051">940-627-7051</a></div></div>
+    <div class="info-card"><div class="contact-info-item"><div class="contact-info-label">Phone</div><div class="contact-info-value"><a href="tel:9406277051">940-627-7051</a></div></div>
       <div class="contact-info-item"><div class="contact-info-label">Email</div><div class="contact-info-value"><a href="mailto:northtexasbarndominiums@gmail.com">northtexasbarndominiums@gmail.com</a></div></div>
       <div class="contact-info-item"><div class="contact-info-label">Address</div><div class="contact-info-value"><a href="https://www.google.com/maps/search/?api=1&amp;query=11970+FM+730+N%2C+Azle%2C+TX+76020" target="_blank" rel="noopener">11970 FM 730 N<br>Azle, Texas 76020</a></div></div>
-      <div class="contact-info-item"><div class="contact-info-label">Hours</div><div class="contact-info-value">Mon – Fri: 8am – 5pm<br>Sat &amp; Sun: Closed</div></div>
-      <div class="contact-info-item"><div class="contact-info-label">Service Area</div><div class="contact-info-value">Azle · Bowie · Bridgeport · Decatur · Denton · Fort Worth · Gainesville · Jacksboro · Mineral Wells · Weatherford<br><br>Within about an hour of Decatur, across Denton, Jack, Montague, Parker, Tarrant and Wise counties</div></div>
-    </div>
+      <div class="contact-info-item"><div class="contact-info-label">Hours</div><div class="contact-info-value">Monday to Friday, 8am to 5pm<br>Saturday and Sunday, closed</div></div>
+      <div class="contact-info-item"><div class="contact-info-label">Service Area</div><div class="contact-info-value">Azle, Bowie, Bridgeport, Decatur, Denton, Fort Worth, Gainesville, Jacksboro, Mineral Wells, Weatherford<br><br>Within about an hour of Decatur, across Denton, Jack, Montague, Parker, Tarrant and Wise counties</div></div></div>
   </div>
 </section>
 
-<div class="cta-band">
-  <div class="cta-text">Ready to build your <em>barndominium?</em></div>
-  <a href="tel:9406277051" class="btn-primary" style="white-space:nowrap;">Call 940-627-7051</a>
+<div class="cta">
+  <h2>Ready to build your <em>barndo?</em></h2>
+  <a href="tel:9406277051" class="btn">Call 940-627-7051</a>
 </div>
 
 <footer>
   <div class="footer-top">
     <div>
-      <a class="footer-logo" href="index.html" aria-label="North Texas Barndominiums home"><img src="assets/img/logo-reverse.png" alt="North Texas Barndominiums"></a>
+      <a class="footer-logo" href="index.html" aria-label="North Texas Barndominiums home"><img src="assets/img/logo-texas.svg" width="128" height="120" alt="North Texas Barndominiums"></a>
       <p class="footer-tagline">Custom barndominiums designed around you and built to last across North Texas.</p>
     </div>
     <div>
@@ -153,6 +153,6 @@
   <div class="footer-rule"></div>
   <div class="footer-bottom"><div class="footer-copy">&copy; 2026 North Texas Barndominiums. All rights reserved.</div><div class="footer-copy footer-credit">Website by <a href="https://www.design-kings.com" target="_blank" rel="noopener">DesignKings</a></div></div>
 </footer>
-<script src="assets/site.js?v=3"></script>
+<script src="assets/site.js?v=4"></script>
 </body>
 </html>
