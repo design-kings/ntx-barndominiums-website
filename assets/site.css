@@ -128,9 +128,10 @@ h2{font-size:57px;margin-bottom:20px}
 .g.lead{grid-column:span 2;grid-row:span 2}
 .g.tall{grid-row:span 2}
 .g.wide{grid-column:span 3}
-.g.wide img{object-position:center 88%}
+.g.wide img,.g img[src*="ext-acreage"]{object-position:center 88%}
 .g.wide2{grid-column:span 2}
 .project-gallery{grid-auto-flow:dense}
+.project-gallery.four{grid-template-columns:repeat(4,1fr)}
 .g img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
 .g:hover img{transform:scale(1.03)}
 .g-cap{position:absolute;left:12px;bottom:12px;right:12px;width:max-content;max-width:calc(100% - 24px);background:rgba(255,255,255,.94);color:var(--char);font-size:14px;font-weight:500;padding:7px 13px;border-radius:999px;opacity:0;transform:translateY(6px);transition:opacity .25s ease,transform .25s ease}
@@ -241,6 +242,8 @@ footer{background:var(--paper);border-top:1px solid var(--line);padding:64px 56p
   .g.lead{grid-column:span 2;grid-row:span 1}
   .g.tall{grid-row:span 1}
   .g.wide,.g.wide2,.g.m-full{grid-column:span 2}
+  .project-gallery.four{grid-template-columns:1fr 1fr}
+  .project-gallery.four .g.tall{grid-row:span 2}
   .g-cap{display:none}
   .contact-form,.info-card{padding:26px 22px}
   .banner{margin:0 18px 36px;border-radius:24px}
