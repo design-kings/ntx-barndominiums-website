@@ -83,7 +83,7 @@
   if (!form) return;
   var status = document.getElementById('cf-status');
   var submit = document.getElementById('cf-submit');
-  var PHONE  = '940-627-2017';
+  var PHONE  = '940-627-7051';
 
   function fieldOf(el){ return el.closest('.form-field'); }
 
