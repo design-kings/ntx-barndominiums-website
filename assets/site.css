@@ -12,7 +12,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,0.97);border-b
 .hero-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(28,28,26,0.1) 0%,rgba(28,28,26,0.58) 100%);}
 .hero-content{position:absolute;bottom:72px;left:60px;right:60px;}
 .hero-eyebrow{font-family:'Barlow',sans-serif;font-size:11px;font-weight:400;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.75);margin-bottom:16px;}
-.hero-title{font-family:'Zilla Slab',serif;font-size:62px;font-weight:300;line-height:1.1;color:#fff;margin-bottom:24px;max-width:620px;}
+.hero-title{font-family:'Zilla Slab',serif;font-size:62px;font-weight:300;line-height:1.1;color:#fff;margin-bottom:24px;}
 .hero-title em{font-style:italic;}
 .hero-btns{display:flex;gap:16px;}
 .btn-primary{font-family:'Barlow',sans-serif;font-size:11px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;background:#fff;color:var(--charcoal);padding:14px 28px;text-decoration:none;display:inline-block;}
@@ -20,7 +20,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,0.97);border-b
 section{padding:88px 60px;}
 .section-eyebrow{font-family:'Barlow',sans-serif;font-size:10px;font-weight:400;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;}
 .section-title{font-family:'Zilla Slab',serif;font-size:40px;font-weight:300;line-height:1.2;color:var(--charcoal);margin-bottom:16px;}
-.section-body{font-family:'Barlow',sans-serif;font-size:15px;font-weight:300;line-height:1.8;color:var(--warm-gray);max-width:620px;}
+.section-body{font-family:'Barlow',sans-serif;font-size:15px;font-weight:300;line-height:1.8;color:var(--warm-gray);}
 .rule{width:48px;height:1px;background:var(--gold);margin:24px 0;}
 .intro{background:var(--cream);display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
 .intro-pillars{display:flex;flex-direction:column;gap:28px;}
@@ -51,7 +51,7 @@ section{padding:88px 60px;}
 .testimonial-quote{font-family:'Zilla Slab',serif;font-size:19px;font-weight:300;font-style:italic;line-height:1.6;color:var(--charcoal);margin-bottom:24px;}
 .testimonial-author{font-family:'Barlow',sans-serif;font-size:12px;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;color:var(--warm-gray);}
 .cta-band{background:var(--charcoal);padding:80px 60px;display:flex;align-items:center;justify-content:space-between;gap:40px;}
-.cta-text{font-family:'Zilla Slab',serif;font-size:36px;font-weight:300;color:#fff;max-width:500px;line-height:1.3;}
+.cta-text{font-family:'Zilla Slab',serif;font-size:36px;font-weight:300;color:#fff;line-height:1.3;}
 .cta-text em{font-style:italic;}
 footer{background:#111110;padding:56px 60px 32px;}
 .footer-top{display:grid;grid-template-columns:2fr 1fr 1fr;gap:60px;margin-bottom:48px;}
@@ -288,11 +288,7 @@ footer{background:#111110;padding:56px 60px 32px;}
 
 
 
-/* Stop single words dropping onto a line of their own */
-h1,h2,h3,.section-title,.cta-text,.hero-title,.about-hero-title,
-.pillar-title,.step-title,.portfolio-card-name,.form-sent h3,.feed-name{text-wrap:balance;}
-p,.section-body,.pillar-body,.step-body,.footer-tagline,.project-meta,
-.testimonial-quote,.contact-info-value{text-wrap:pretty;}
+/* Text only wraps when the line no longer fits the screen (no balanced or capped line lengths) */
 
 /* Full-width intro paragraphs */
 .section-body-wide{max-width:none;}
@@ -360,6 +356,6 @@ a.portfolio-card{display:block;}
 .faq-item summary::after{content:"+";position:absolute;right:4px;top:18px;font-family:'Barlow',sans-serif;font-weight:300;font-size:24px;color:var(--gold);}
 .faq-item[open] summary::after{content:"\2013";}
 .faq-item summary:focus-visible{outline:1px solid var(--gold);outline-offset:4px;}
-.faq-item p{font-family:'Barlow',sans-serif;font-size:15px;font-weight:300;line-height:1.8;color:var(--warm-gray);padding:0 40px 24px 0;max-width:720px;}
+.faq-item p{font-family:'Barlow',sans-serif;font-size:15px;font-weight:300;line-height:1.8;color:var(--warm-gray);padding:0 40px 24px 0;}
 @media(max-width:768px){.faq-item summary{font-size:18px;padding-right:32px;}.faq-item p{padding-right:0;}}
 .hero-btns .btn-ghost{background:transparent;}
