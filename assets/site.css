@@ -359,3 +359,8 @@ a.portfolio-card{display:block;}
 .faq-item p{font-family:'Barlow',sans-serif;font-size:15px;font-weight:300;line-height:1.8;color:var(--warm-gray);padding:0 40px 24px 0;}
 @media(max-width:768px){.faq-item summary{font-size:18px;padding-right:32px;}.faq-item p{padding-right:0;}}
 .hero-btns .btn-ghost{background:transparent;}
+
+/* Footer: three columns sized to their content, extra space spread evenly between them, Contact flush with the right edge */
+@media(min-width:769px){
+  .footer-top{grid-template-columns:auto auto auto;justify-content:space-between;column-gap:48px;}
+}
