@@ -31,6 +31,7 @@ The gallery photos came from past builds posted on the Titan Metal Buildings Fac
 - Remove the "PREVIEW FOR REVIEW" bar from each page and the `noindex` meta tag.
 - Create a Web3Forms access key and put it in `data-access-key` on the form in `contact.html`. Until then the form asks people to call.
 - Replace `robots.txt` with the launch version: `Allow: /` for everyone, the AI crawler rules used on buildnorthtexas.com, and `Sitemap: https://ntxbarndos.com/sitemap.xml`.
+- Switch the `og:url`, `og:image` and `twitter:image` tags on every page from the GitHub Pages preview address to `https://ntxbarndos.com/` (the share image is `assets/img/share.jpg`).
 - In GitHub, set Settings, Pages, Custom domain to `ntxbarndos.com`, then point the domain's DNS at GitHub Pages and unpublish the GoDaddy Airo page.
 
 ## Cache busting
